@@ -12,4 +12,4 @@ Projekt: https://paintnguess.herokuapp.com/
 
 
 
-[Projektiplaan](https://bitbucket.org/avlad94/paintnguess/wiki/Projektiplaan).
+[Projektiplaan](https://github.com/Samiuel/paintnguess/wiki/Projektiplaan).
