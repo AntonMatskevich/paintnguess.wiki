@@ -13,3 +13,6 @@ Projekt: https://paintnguess.herokuapp.com/
 
 
 [Projektiplaan](https://github.com/Samiuel/paintnguess/wiki/Projektiplaan).
+
+
+[Validaatori vead]()
