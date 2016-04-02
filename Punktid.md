@@ -2,7 +2,7 @@
 
 2. etapp:
 
-3. etapp: Andmete salvestamine andmebaasi, andmebaasi andmete esitamine (JSON kujul), HTML ja CSS standardid.
+3. etapp: Andmete salvestamine andmebaasi, andmebaasi andmete esitamine (JSON kujul), standardid.
 
 4. etapp:
 
