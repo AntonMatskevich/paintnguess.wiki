@@ -6,6 +6,6 @@
 
 4. etapp: Autoriseerimine, JavaScriptiga lehel muudatuste tegemine vastusena kasutaja tegevusele, Painter (offline osa), Autentimine (Facebook, Google).
 
-5. etapp:
+5. etapp: Meldimise järel näidatakse lehte, millele kasutaja soovis minna ("Play game" juhul), Veebilehel sisu esitamine kaardil (about us lehel), 
 
 6. etapp:
