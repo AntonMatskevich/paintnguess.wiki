@@ -19,8 +19,6 @@ Projekti panustamine:
 
 * Anton: varajaste eksamite tõttu aega on rohkem pigem alguses.
 
-* Meri Liis: nii palju kui oskan ja jõuan juurde õppida, aga mitte vähem kui kolmandik kogu tööst
-
 * Vlad: võrdne aja panustamine projekti kogu valmistamisaja vältel
 
 Arendamist teeb igaüks oma kodus, kuid vajadusel saame kokku praktikumis probleemide lahendamiseks.
