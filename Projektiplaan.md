@@ -81,11 +81,8 @@ Arendamist teeb igaüks oma kodus, kuid vajadusel saame kokku praktikumis proble
 | Funktsioon                                                                     | Tähtaeg      | Valmimine | Punktid | Kes vastutab |
 |--------------------------------------------------------------------------|--------------|-----------|---------|--------------|
 | Joonistaja "painter" offline osa                       | 4. etapp          |           |         |              |
-| Joonistaja "painter" online osa                        | 5. etapp          |           |         |              |
-| Chat                                                   | 5. etapp          |           |         |              |
-| Jaotus meeskondadeks                                   | 5. etapp          |           |         |              |
-| Jaotus ruumidesse                                      | 5. etapp          |           |         |              |
-| Käimine mänguväljal (google-map)                       | 6. etapp          |           |         |              |
+| Joonistaja "painter" online osa                        | 6. etapp          |           |         |              |
+| Chat                                                   | 6. etapp          |           |         |              |
 | Punkte kokku                                           |              |           |         |              |
 
 
