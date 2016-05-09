@@ -1,0 +1,1 @@
+Logides sisse on võimalik siseneda mänguruumi, kus ilma ühenduseta saab joonistada ja kustutada oma joonistatud asju (double click).
