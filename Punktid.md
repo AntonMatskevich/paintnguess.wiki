@@ -8,4 +8,4 @@
 
 5. etapp: Meldimise järel näidatakse lehte, millele kasutaja soovis minna ("Play game" juhul), Veebilehel sisu esitamine kaardil (about us lehel).
 
-6. etapp:
+6. etapp: [Võrguühenduseta kasutatav vähemalt osa funktsionaalsust],
