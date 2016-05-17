@@ -1,11 +1,11 @@
 # Google PageSpeed #
 
-** Mobile **
+**Mobile**
 
 User experience: 74/100
 
 Speed: 76/100
 
-** Desktop **
+**Desktop**
 
 Suggestions Summary: 88/100
