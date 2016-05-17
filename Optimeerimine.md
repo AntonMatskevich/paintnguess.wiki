@@ -12,17 +12,17 @@ Suggestions Summary: 88/100
 
 
 Suggestions:
-* Use legible font sizes
-* Configure the viewport
-* Size content to viewport
-* Size tap targets appropriately
-* Eliminate render-blocking JavaScript and CSS in above-the-fold content
-* Leverage browser caching
-* Show how to fix
-* Enable compression
-* Show how to fix
+* Use legible font sizes (used)
+* Configure the viewport (not used because of app specifications)
+* Size content to viewport (used)
+* Size tap targets appropriately (not used, because it's controversial with the first point)
+* Eliminate render-blocking JavaScript and CSS in above-the-fold content (used)
+* Leverage browser caching (not used: recommendation is not understandable)
+* Enable compression (not used, because not found tutorial for our specific web server)
 * Minify HTML
-* Show how to fix
 * Minify JavaScript
-* Show how to fix
-* Minify CSS
+* Minify CSS (all minifiers not used, because it's not significant)
+
+
+## After changes ##
+
