@@ -26,3 +26,12 @@ Suggestions:
 
 ## After changes ##
 
+**Mobile**
+
+User experience: 76/100
+
+Speed: 89/100
+
+**Desktop**
+
+Suggestions Summary: 95/100
