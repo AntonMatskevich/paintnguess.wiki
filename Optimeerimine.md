@@ -12,7 +12,7 @@ Suggestions Summary: 88/100
 
 
 Suggestions:
-* Use legible font sizes (used)
+* Use legible font sizes (used, but didn't work)
 * Configure the viewport (not used because of app specifications)
 * Size content to viewport (used)
 * Size tap targets appropriately (not used, because it's controversial with the first point)
