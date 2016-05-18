@@ -12,6 +12,8 @@ Testitud:
 
 Peamine testide suit on nimega [mainTestSuit](https://github.com/AntonMatskevich/paintnguess/blob/master/test/automatonTests/mainTestSuit), duh.
 
+[Kõik automaattestid](https://github.com/AntonMatskevich/paintnguess/tree/master/test/automatonTests)
+
 [Report](https://github.com/AntonMatskevich/paintnguess/blob/master/test/automatonTests/mainTestSuitReport) genereeritud samuti Firefoxi pluginniga.
 
 mainTestSuit võib käivitada korduvalt.
