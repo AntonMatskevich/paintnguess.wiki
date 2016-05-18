@@ -1,4 +1,4 @@
-Testimiseks kasutasin Selenium IDE for Firefox.
+Testimiseks kasutasin Selenium IDE for Firefox. NB! Parim tulemus tuleb kiirusega "Slow."
 
 Testitud:
 
