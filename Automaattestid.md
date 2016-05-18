@@ -18,5 +18,6 @@ Peamine testide suit on nimega [mainTestSuit](https://github.com/AntonMatskevich
 
 mainTestSuit võib käivitada korduvalt.
 Need testid, mis nõuavad sisselogitud olekud annavad "fail" kui on välja logitud.
-Näiteks: Kui läbiti mainTestSuit ning proovitakse eraldi chati kirjutamist testida, 
-siis annab tulemuseks "fail."
+Näiteks: 
+Kui peale väljalogimistesti pannakse kogu suit käima uuesti - kõik toimib.
+Kuid, kui tahetakse käivitada mõni test kus on vaja sisselogitud olek, siis tuleb kas manuaalselt sisse logida, või leppida "fail" tulemusega.
