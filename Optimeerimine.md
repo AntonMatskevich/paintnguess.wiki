@@ -21,7 +21,7 @@ Suggestions:
 * Enable compression (not used, because not found tutorial for our specific web server)
 * Minify HTML
 * Minify JavaScript
-* Minify CSS (all minifiers not used, because it's not significant)
+* Minify CSS (all minifiers not used, because it's not significant) (migrated from CSS to LESS)
 
 
 ## After changes ##
@@ -30,8 +30,8 @@ Suggestions:
 
 User experience: 76/100
 
-Speed: 89/100
+Speed: 90/100
 
 **Desktop**
 
-Suggestions Summary: 95/100
+Suggestions Summary: 96/100
