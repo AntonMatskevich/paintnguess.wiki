@@ -15,7 +15,7 @@ Tabel ja graafik illustratsiooniks.
 
 ![](https://github.com/AntonMatskevich/paintnguess/blob/master/test/stressTests/graph.png)
 
-On näha, et Room lehekülje laadimisega läheb kõige kauem, kuna sinna minnes teostatakse
+On näha, et Room lehekülg on kõige probleemsem, kuna sinna minnes teostatakse
 autentimise kontroll. Ning juhul, kui see puudub suunatakse login leheküljele.
 
 Samuti võib märkida, et homepage ja logini leheküljede maksimum ooteajad on kõige suuremad,
