@@ -1,4 +1,4 @@
-Testimiseks kasutasin Selenium IDE for Firefox
+Testimiseks kasutasin Selenium IDE for Firefox.
 
 Testitud:
 
@@ -10,7 +10,9 @@ Testitud:
 * Vale parooli/kasutajatunnusega sisselogimine
 * Olemasoleva kasutajatunnusega registreerimine
 
-Peamine testide suit on nimega mainTestSuit. 
+Peamine testide suit on nimega [mainTestSuit](https://github.com/AntonMatskevich/paintnguess/blob/master/test/automatonTests/mainTestSuit), duh.
+
+[Report](https://github.com/AntonMatskevich/paintnguess/blob/master/test/automatonTests/mainTestSuitReport) genereeritud samuti Firefoxi pluginniga.
 
 mainTestSuit võib käivitada korduvalt.
 Need testid, mis nõuavad sisselogitud olekud annavad "fail" kui on välja logitud.
