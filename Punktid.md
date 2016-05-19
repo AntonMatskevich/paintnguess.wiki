@@ -8,4 +8,4 @@
 
 5. etapp: Meldimise järel näidatakse lehte, millele kasutaja soovis minna ("Play game" juhul), Veebilehel sisu esitamine kaardil (about us lehel).
 
-6. etapp: optimeerimine.
+[6. etapp.](https://github.com/AntonMatskevich/paintnguess/wiki/6.-Etapiks-t%C3%A4htajalised-%C3%BClesanded.)
